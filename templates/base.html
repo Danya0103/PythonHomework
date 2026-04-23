@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Мій сайт{% endblock %}</title>
+
+    <link rel="stylesheet" href="/static/css/global.css">
+
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Головна</a></li>
+                <li><a href="/products">Товари</a></li>
+                <li><a href="/contact">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Навчальний проект</p>
+    </footer>
+
+    <script src="/static/js/global.js"></script>
+
+    {% block extra_js %}{% endblock %}
+</body>
+</html>
